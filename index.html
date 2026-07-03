@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- Background Audio - Add 'bg.mp3' to your folder! -->
+    <audio id="bg-music" loop autoplay>
+        <source src="bg.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="music-controls" style="position:fixed; top:20px; right:20px; z-index:100;">
+        <button id="music-toggle" class="btn" style="background: rgba(255, 255, 255, 0.5); border: 2px solid #ff69b4; padding: 10px 20px; border-radius: 30px; color: #ff1493; cursor:pointer; font-weight: bold;">🎵 Play Music</button>
+    </div>
+
+    <div class="cursor"></div>
+
+    <div id="countdown-container" class="container">
+        <h2 style="font-family: 'Dancing Script', cursive; font-size: 2.5rem; color: #ff1493;">Countdown to Her Special Day! ⏳</h2>
+        <div id="timer" style="font-size: 2rem; color: #ff69b4; margin: 20px 0; font-weight: bold;">Loading...</div>
+        <p style="color: #666;"></p>
+    </div>
+
+    <div class="container" id="main-content" style="display: none;">
+        <h1>Happy Birthday Rutuja💗</h1>
+        <div class="greeting"></div>
+        <button class="cta-button">Click to Enter Our World 💕</button>
+    </div>
+
+    <script src="script.js">
+        
+    </script>
+</body>
+</html>

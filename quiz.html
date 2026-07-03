@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Couple's Quiz 💖</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+    <div class="custom-cursor">
+        <svg viewBox="0 0 24 24">
+            <path fill="#ff69b4" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+    </div>
+
+    <!-- Background Audio - Add 'bg.mp3' to your folder! -->
+    <audio id="bg-music" loop>
+        <source src="bg.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="music-controls">
+        <button id="music-toggle" class="btn">🎵 Play Music</button>
+    </div>
+
+    <div class="container">
+        <h1 class="quiz-title">Let's see how well you know us! 💕</h1>
+        
+        <div class="quiz-card" id="quiz-card">
+            <div class="progress">Question <span id="current-q">1</span> of <span id="total-q">3</span></div>
+            <h2 id="question-text">Loading question...</h2>
+            
+            <div class="options-container" id="options-container">
+                <!-- Options injected via JS -->
+            </div>
+        </div>
+
+        <div class="success-screen" id="success-screen" style="display: none;">
+            <h2>You Passed! 🎉</h2>
+            <p>I knew you would! You're the best.</p>
+            <button class="next-page-btn" id="next-page-btn">Continue to Our Memories ✨</button>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
